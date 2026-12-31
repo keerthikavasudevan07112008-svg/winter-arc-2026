@@ -1,0 +1,12 @@
+<h2>My Average Calculator</h2>
+<input id="a" type="number" placeholder="Mark 1">
+<input id="b" type="number" placeholder="Mark 2">
+<button onclick="find()">Find Average</button>
+<p id="out"></p>
+<script>
+function find() {
+  let x = Number(document.getElementById("a").value);
+  let y = Number(document.getElementById("b").value);
+  document.getElementById("out").textContent = "Average: " + (x + y) / 2;
+}
+</script>
